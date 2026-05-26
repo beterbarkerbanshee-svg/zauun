@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zaun Tech — Mobile & Web Development</title>
+    <meta
+      name="description"
+      content="Zaun Tech builds Flutter mobile apps and modern websites with HTML, CSS, and TypeScript."
+    />
+    <script>
+      (function() {
+        const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') document.documentElement.classList.add('dark');
+        const lang = localStorage.getItem('language') || 'en';
+        document.documentElement.setAttribute('lang', lang);
+        document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="#home" class="brand" data-i18n-key="brand">Zaun Tech</a>
+        <div class="header-actions">
+          <div class="lang-picker">
+            <button id="languageToggle" class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false">EN</button>
+            <div id="languageMenu" class="lang-menu" aria-label="Choose language">
+              <button class="lang-option" data-lang="en" type="button">English</button>
+              <button class="lang-option" data-lang="ar" type="button">العربية</button>
+            </div>
+          </div>
+          <div class="theme-picker">
+            <input id="themeToggle" class="theme-switch" type="checkbox" aria-label="Switch theme" />
+            <label class="theme-toggle" for="themeToggle">
+              <span class="theme-icon theme-sun">☀️</span>
+              <span class="theme-icon theme-moon">🌙</span>
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link active" data-i18n-key="navHome">Home</a>
+        <a href="services.html" class="nav-link" data-i18n-key="navServices">Services</a>
+        <a href="dashboard.html" class="nav-link" data-i18n-key="navDashboard">My project</a>
+        <a href="contact.html" class="nav-link" data-i18n-key="navContact">Contact</a>
+      </nav>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n-key="heroBadge">Zaun Tech</p>
+            <h1 data-i18n-key="heroHeading">Build modern apps and websites with precision.</h1>
+            <p data-i18n-key="heroText">
+              Flutter mobile apps and polished web experiences using HTML, CSS,
+              and TypeScript — designed to launch fast and scale cleanly.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="services.html" data-i18n-key="heroServicesBtn">Our services</a>
+              <a class="btn secondary" href="contact.html" data-i18n-key="heroContactBtn">Start a project</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-card">
+              <span class="badge" data-i18n-key="heroFeatured">Featured</span>
+              <h2 data-i18n-key="heroFeaturedProject">gov_guide</h2>
+              <p data-i18n-key="heroFeaturedText">
+                A mobile app designed to help citizens discover government
+                services, access information, and complete tasks quickly.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-header">
+            <p class="section-label" data-i18n-key="workLabel">Work</p>
+            <h2 data-i18n-key="workHeading">Current focus</h2>
+          </div>
+          <article class="highlight-card">
+            <h3 data-i18n-key="workProjectTitle">gov_guide</h3>
+            <p data-i18n-key="workProjectText">
+              A citizen-focused government guide app that helps people find
+              services, read instructions, and complete tasks with confidence.
+            </p>
+            <div class="chip-row">
+              <span>Flutter</span>
+              <span>UI/UX</span>
+              <span>Accessibility</span>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p data-i18n-key="footerText">&copy; 2026 Zaun Tech. Modern mobile and web development.</p>
+      </footer>
+    </div>
+        <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zaun Tech — Services</title>
+    <meta
+      name="description"
+      content="Zaun Tech services for Flutter, web, and payment integration."
+    />
+    <script>
+      (function() {
+        const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') document.documentElement.classList.add('dark');
+        const lang = localStorage.getItem('language') || 'en';
+        document.documentElement.setAttribute('lang', lang);
+        document.documentElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      })();
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="index.html" class="brand" data-i18n-key="brand">Zaun Tech</a>
+        <div class="header-actions">
+          <div class="lang-picker">
+            <button id="languageToggle" class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false">EN</button>
+            <div id="languageMenu" class="lang-menu" aria-label="Choose language">
+              <button class="lang-option" data-lang="en" type="button">English</button>
+              <button class="lang-option" data-lang="ar" type="button">العربية</button>
+            </div>
+          </div>
+          <div class="theme-picker">
+            <input id="themeToggle" class="theme-switch" type="checkbox" aria-label="Switch theme" />
+            <label class="theme-toggle" for="themeToggle">
+              <span class="theme-icon theme-sun">☀️</span>
+              <span class="theme-icon theme-moon">🌙</span>
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link" data-i18n-key="navHome">Home</a>
+        <a href="services.html" class="nav-link active" data-i18n-key="navServices">Services</a>
+        <a href="dashboard.html" class="nav-link" data-i18n-key="navDashboard">My project</a>
+        <a href="contact.html" class="nav-link" data-i18n-key="navContact">Contact</a>
+      </nav>
+
+      <main>
+        <section class="section">
+          <div class="section-header">
+            <p class="section-label" data-i18n-key="servicesLabel">Services</p>
+            <h2 data-i18n-key="servicesHeading">Focused mobile and web development.</h2>
+          </div>
+          <div class="grid-card services-grid">
+            <article class="project-card">
+              <h3 data-i18n-key="service1Title">Flutter App Development</h3>
+              <p data-i18n-key="service1Text">
+                Build polished mobile apps with responsive UI, fast performance,
+                and a strong usability focus.
+              </p>
+              <div class="card-actions">
+                <a class="btn primary" href="service-purchase.html?serviceId=flutter" data-i18n-key="requestService">Request service</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <h3 data-i18n-key="service2Title">Web Development</h3>
+              <p data-i18n-key="service2Text">
+                Create modern websites with HTML, CSS, and TypeScript that are
+                clean, fast, and easy to maintain.
+              </p>
+              <div class="card-actions">
+                <a class="btn primary" href="service-purchase.html?serviceId=web" data-i18n-key="requestService">Request service</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <h3 data-i18n-key="service3Title">Payment Integration</h3>
+              <p data-i18n-key="service3Text">
+                Add trusted local payment methods like Sham Cash alongside web
+                and mobile delivery.
+              </p>
+              <div class="card-actions">
+                <a class="btn primary" href="service-purchase.html?serviceId=payment" data-i18n-key="requestService">Request service</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-header">
+            <p class="section-label" data-i18n-key="paymentLabel">Payment</p>
+            <h2 data-i18n-key="paymentHeading">Easy local payment methods.</h2>
+          </div>
+          <div class="grid-card payment-grid">
+            <article class="project-card">
+              <h3 data-i18n-key="payment1Title">Sham Cash</h3>
+              <p data-i18n-key="payment1Text">
+                Support for Sham Cash to make payments easy for local customers.
+              </p>
+            </article>
+            <article class="project-card">
+              <h3 data-i18n-key="payment2Title">Card & Bank</h3>
+              <p data-i18n-key="payment2Text">
+                Add credit card, bank transfer, or mobile wallet options as needed.
+              </p>
+            </article>
+            <article class="project-card">
+              <h3 data-i18n-key="payment3Title">Trusted checkout</h3>
+              <p data-i18n-key="payment3Text">
+                A smooth checkout flow to keep customers confident and converting.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p data-i18n-key="footerText">&copy; 2026 Zaun Tech. Modern mobile and web development.</p>
+      </footer>
+    </div>
+        <script src="js/script.js"></script>
+  </body>
+</html>
+

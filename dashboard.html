@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zaun Tech — My Project</title>
+    <meta
+      name="description"
+      content="View and manage your project requests with Zaun Tech."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a href="index.html" class="brand" data-i18n-key="brand">Zaun Tech</a>
+        <div class="header-actions">
+          <div class="lang-picker">
+            <button id="languageToggle" class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false">EN</button>
+            <div id="languageMenu" class="lang-menu" aria-label="Choose language">
+              <button class="lang-option" data-lang="en" type="button">English</button>
+              <button class="lang-option" data-lang="ar" type="button">العربية</button>
+            </div>
+          </div>
+          <div class="theme-picker">
+            <input id="themeToggle" class="theme-switch" type="checkbox" aria-label="Switch theme" />
+            <label class="theme-toggle" for="themeToggle">
+              <span class="theme-icon theme-sun">☀️</span>
+              <span class="theme-icon theme-moon">🌙</span>
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link" data-i18n-key="navHome">Home</a>
+        <a href="services.html" class="nav-link" data-i18n-key="navServices">Services</a>
+        <a href="dashboard.html" class="nav-link active" data-i18n-key="navDashboard">My project</a>
+        <a href="contact.html" class="nav-link" data-i18n-key="navContact">Contact</a>
+      </nav>
+
+      <main>
+        <section class="section">
+          <div class="section-header">
+            <p class="section-label" data-i18n-key="accountLabel">Account</p>
+            <h2 data-i18n-key="dashboardHeading">My project</h2>
+            <p data-i18n-key="dashboardText">View requested work, check project status, and ask for support.</p>
+          </div>
+          <div id="purchasesList" class="grid-card"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p data-i18n-key="footerText">&copy; 2026 Zaun Tech. Modern mobile and web development.</p>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          if (typeof getPreferredTheme === 'function' && typeof applyTheme === 'function') {
+            applyTheme(getPreferredTheme());
+          }
+          if (typeof getPreferredLanguage === 'function' && typeof applyLanguage === 'function') {
+            applyLanguage(getPreferredLanguage());
+          }
+        });
+      </script>
+  </body>
+</html>
